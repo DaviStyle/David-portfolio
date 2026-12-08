@@ -250,6 +250,20 @@ body {
   background: #aeb39f;
 }
 .chess-board .move { background: #c58b6c !important; color: #fff; }
+.split-demo { width: min(280px, 90%); align-self: center; display: grid; gap: 12px; }
+.split-in { display: flex; justify-content: space-between; align-items: baseline; color: var(--muted); font-size: 9px; letter-spacing: .1em; }
+.split-in b { color: var(--ink); font: 400 22px var(--serif); letter-spacing: 0; }
+.split-bar { display: flex; height: 26px; border: 3px solid #c7c5b9; }
+.split-bar span { display: grid; place-items: center; color: #fff; font-size: 9px; }
+.split-bar span:nth-child(1), .dot.d1 { background: var(--olive); }
+.split-bar span:nth-child(2), .dot.d2 { background: #c58b6c; }
+.split-bar span:nth-child(3), .dot.d3 { background: #8d9479; }
+.split-bar span:nth-child(4), .dot.d4 { background: #6e7066; }
+.split-rows { list-style: none; margin: 0; padding: 0; font-size: 11px; color: var(--ink); }
+.split-rows li { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px dashed #c7c5b9; }
+.split-rows em { margin-left: auto; font-style: normal; color: var(--muted); }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.project-feature + .project-feature { margin-top: 18px; }
 .project-info { padding: 10px 0; }
 .project-type { font-size: 9px; }
 .project-info h3, .project-card h3 {
